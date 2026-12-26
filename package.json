@@ -1,0 +1,16 @@
+{
+  "name": "mdlinks",
+  "version": "0.1.0",
+  "description": "Find broken local links and heading anchors in Markdown files. Works offline.",
+  "main": "mdlinks.js",
+  "bin": {
+    "mdlinks": "mdlinks.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
