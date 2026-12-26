@@ -22,6 +22,7 @@ function slug(heading) {
   return heading
     .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/<[^>]+>/g, '')
+    .replace(/(?<![\p{L}\p{N}_`])(__?)(?=[^\s_])(.*?[^\s_])\1(?![\p{L}\p{N}_`])/gu, '$2')
     .trim().toLowerCase()
     .replace(/[^\p{L}\p{M}\p{N}\p{Pc}\- ]/gu, '')
     .replace(/ /g, '-');

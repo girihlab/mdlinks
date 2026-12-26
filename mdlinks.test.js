@@ -6,7 +6,7 @@ const path = require('node:path');
 const { slug, anchors, links, checkFile } = require('./mdlinks.js');
 
 test('slug', () => {
-  for (const [a, b] of [['Hello, World!', 'hello-world'], ['API `v2` & more', 'api-v2--more'], ['Oʻzbekcha qism', 'oʻzbekcha-qism'], ['See [docs](x.md)', 'see-docs'], ['snake_case', 'snake_case']]) assert.equal(slug(a), b);
+  for (const [a, b] of [['Hello, World!', 'hello-world'], ['API `v2` & more', 'api-v2--more'], ['Oʻzbekcha qism', 'oʻzbekcha-qism'], ['See [docs](x.md)', 'see-docs'], ['snake_case', 'snake_case'], ['_it_ and __bold__ x', 'it-and-bold-x'], ['`_private_`', '_private_']]) assert.equal(slug(a), b);
 });
 test('anchors', () => {
   const a = anchors('# Same\n# Same\nTitle\n===\n```\n# not a heading\n```\n<a id="Custom"></a>\n## Use `npm` ##\n');
